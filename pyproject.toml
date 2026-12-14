@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wayback-homepages"
+version = "0.1.0"
+description = "Fetch archived company homepages from the Wayback Machine at chosen dates, as clean text"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Hana Kwon"}]
+requires-python = ">=3.9"
+dependencies = []
+classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License", "Topic :: Scientific/Engineering"]
+
+[project.scripts]
+wayback-homepages = "wayback_homepages.cli:main"
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["wayback_homepages"]
